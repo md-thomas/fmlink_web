@@ -1,3 +1,7 @@
+> **Moved:** this guide is now fmlink's
+> [GettingStarted.md](https://github.com/md-thomas/fmlink/blob/main/GettingStarted.md),
+> and this repo is archived. The copy below is out of date.
+
 # Getting started
 
 Setting up an FMlink station on a new computer, from a bare Linux install
